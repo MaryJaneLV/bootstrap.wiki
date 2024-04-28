@@ -1,1 +1,1 @@
-Welcome to the bootstrap wiki!
+This repository serves as the platform for the Maintenance/Evolution of a Software Product project within the Software Understanding and Evolution class. It focuses on the continuous improvement and evolution of a software product, fostering learning and practical application in software maintenance and evolution principles.
