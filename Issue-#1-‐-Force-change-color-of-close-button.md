@@ -49,24 +49,36 @@ In this diagram, we have the following use cases:
 ### Adapt Close Button Color
 
 **Description**: Enable the close button component in Bootstrap to dynamically adjust color based on the background color of its parent.
+
 **Actors**: Web Developer
+
 **Preconditions**: None
+
 **Post-conditions**: The close button adapts color to maintain contrast and visibility.
+
 **Main Flow**: 
+
 Web Developer configures Bootstrap to enable close button color adaptation. 
 When the website is in dark mode (data-bs-theme = “dark”), the close button within a parent element with a lighter background color should be able to be forced to switch to a different theme color.
 The close button can be forced to switch its color, despite the background of its parent element. 
+
 **Alternative Flow**: None
 
 	2. Set ` data-bs-theme ` attribute
 
-**Description**: Allow developers to specify the color adaptation behavior of the close button by setting the data-bs-theme` attribute.
+**Description**: Allow developers to specify the color adaptation behavior of the close button by setting the data-bs-theme attribute.
+
 **Actors**: Web Developer
+
 **Preconditions**: None
+
 **Post-conditions**: The data-bs-theme attribute is applied to the close button, influencing its color adaptation behavior. 
+
 **Main Flow**:
+
 Web Developer sets the data-bs-theme` attribute to “light” on the close button. 
 The close button ignores color adaptation and maintains its color, ensuring consistency and contrast.
-Alternative Flow: None
+
+**Alternative Flow**: None
 
 
