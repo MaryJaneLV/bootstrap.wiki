@@ -1,10 +1,48 @@
 # Issue Description & Requirements 
 
+The issue involves a bug introduced by commits #30262 and 7fc4037 in the Bootstrap project. These commits attempted to optimize the handling of link decorations by omitting the `text-decoration` property when the value matches a specific condition. However, this approach led to incorrect behavior, as it did not consider all possible values for `text-decoration`. Specifically, it incorrectly handled the `$link-decoration` and `$link-hover-decoration` variables in various SCSS files. This bug can lead to visual inconsistencies or unexpected rendering of link decorations.
+
+The issue involves the incorrect handling of link decorations in several SCSS files of the application. Specifically, the code attempts to make link decorations DRY by not including the `text-decoration` property when the value matches a particular value. However, this approach does not consider all possible values, leading to incorrect behavior. The fix should ensure that the `text-decoration` property is applied correctly based on the specified conditions.
+
+### Requirements
+
+* Application Type: Web application (Bootstrap framework)
+* Context: The issue affects the rendering of link decorations in various components of the Bootstrap framework, impacting the visual appearance and usability of web pages built using Bootstrap.
+
 # Changes to the source code files 
+The affected SCSS files are:
+* scss/_buttons.scss
+* scss/_card.scss
+* scss/_dropdown.scss
+* scss/_list-group.scss
+* scss/_nav.scss
+* scss/_navbar.scss
+* scss/_pagination.scss
+
 
 # Design of the fix
 
-## UML Use Case
+A proposed fix involves adjusting the condition logic to correctly handle the text-decoration property based on the specified requirements. Here's the proposed fix illustrated in a UML sequence diagram:
+
+< UML Diagram Here >
+
+## Fix Source Code
+
+```
+// In _buttons.scss, _card.scss, _dropdown.scss, _list-group.scss, _nav.scss, _navbar.scss, _pagination.scss
+
+// Replace the existing code with the following fix
+text-decoration: if($link-decoration == none, null, $link-decoration);
+@if ($link-hover-decoration != underline) {
+  text-decoration: $link-hover-decoration;
+}
+```
+
+# Fix Submission
+The fix was submitted as a pull request on GitHub:
+< PR Link >
+
+
 
 
 
