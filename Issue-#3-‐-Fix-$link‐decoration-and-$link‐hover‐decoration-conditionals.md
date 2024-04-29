@@ -61,7 +61,7 @@ text-decoration: if($link-decoration == none, null, $link-decoration);
   * All links and text elements should have text-decoration set to the corresponding value of $link-decoration.
   * Hover effects should not override the set text-decoration (unless explicitly defined in $link-hover-decoration).
 
-Scenario 2: Interaction with $link-hover-decoration
+**Scenario 2: Interaction with $link-hover-decoration**
 * Test Values: 
   * $link-decoration: none
   * $link-decoration: underline
