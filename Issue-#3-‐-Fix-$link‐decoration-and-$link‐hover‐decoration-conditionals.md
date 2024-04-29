@@ -20,15 +20,31 @@ The issue impacts the following SCSS files within the Bootstrap project:
 * scss/_navbar.scss
 * scss/_pagination.scss
 
-**Before Fix:**
+In these files, the original code attempted to optimize the handling of link decorations by excluding the text-decoration property under specific conditions. However, this approach resulted in incorrect behavior due to a lack of consideration for all possible text-decoration values. The fix addresses this issue by ensuring the proper handling of the text-decoration property based on specified conditions.
 
-<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/1009df4c-fa2c-452e-b5d5-500a7853cd0b" width=70% height=70%>
+The fix involved adjusting the conditional logic as follows:
 
-**After Fix:**
+**Changed from:**
+```text-decoration: if($link-decoration == none, null, none);```
 
-<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/aa76550a-3ff2-4331-aecb-dce23b44d384" width=70% height=70%>
+  <img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/2d5cb153-7621-4dab-9f87-002e79125d60" width=70% height=70%>
 
-In these files, the original code attempted to optimize link decoration handling by omitting the text-decoration property under specific conditions. However, this led to incorrect behavior due to incomplete consideration of all possible text-decoration values. The fix aims to rectify this by ensuring proper handling of the text-decoration property based on specified conditions.
+**to:**
+```text-decoration: if($link-decoration == none, null, $link-decoration);```
+
+<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/246d2cdf-a433-4636-862e-1299ca3cd448" width=70% height=70%>
+
+**Changed from:**
+```text-decoration: if($link-hover-decoration == underline, none, null);```
+
+<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/672e2e4c-0f21-4d55-a9b3-e32b0bbf9981" width=70% height=70%>
+
+**to:**
+```@if ($link-hover-decoration != underline) { text-decoration: $link-hover-decoration;}```
+
+<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/a54550c3-ded5-4c2d-ba72-25f3b4c39fdd" width=70% height=70%>
+
+These adjustments ensure that the text-decoration property is correctly applied according to the specified conditions.
 
 # Design of the fix
 
@@ -37,25 +53,20 @@ A proposed fix involves adjusting the condition logic to correctly handle the te
 ![UML - Design of the fix](https://github.com/MaryJaneLV/bootstrap/assets/387876/b3c234ec-92c1-495f-862f-52afe3b6a48f)
 
 ## Proposed Fix Design
+
+Replace the existing code with the following fix in _buttons.scss, _card.scss, _dropdown.scss, _list-group.scss, _nav.scss, _navbar.scss, _pagination.scss.
+
 1. Updated Conditional Logic:
 * Remove the original conditionals.
 * Set `text-decoration` to `$link-decoration`.
+
+    ```text-decoration: if($link-decoration == none, null, $link-decoration);```
 
 2. Separate link-hover-decoration Handling:
 * Use an @if statement to check if `$link-hover-decoration` is not equal to underline.
 * If true, set `text-decoration` to `$link-hover-decoration`.
 
-## Fix Source Code
-
-```
-// In _buttons.scss, _card.scss, _dropdown.scss, _list-group.scss, _nav.scss, _navbar.scss, _pagination.scss
-
-// Replace the existing code with the following fix
-text-decoration: if($link-decoration == none, null, $link-decoration);
-@if ($link-hover-decoration != underline) {
-  text-decoration: $link-hover-decoration;
-}
-```
+   ```@if ($link-hover-decoration != underline) { text-decoration: $link-hover-decoration;}```
 
 ### Test Scenarios
 
