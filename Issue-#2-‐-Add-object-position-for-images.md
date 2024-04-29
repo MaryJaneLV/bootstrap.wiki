@@ -111,4 +111,4 @@ In this use case diagram, we have the following use cases:
 
 Moving forward, we remain committed to fostering an open and collaborative development process, where community feedback and contributions continue to drive the evolution of Bootstrap as a leading front-end framework.
 
-A pull request was created [PR2](https://github.com/MaryJaneLV/bootstrap/pull/2)
+A pull request was created in the forked repository [PR2](https://github.com/MaryJaneLV/bootstrap/pull/2) as well as in the original one [#39930](https://github.com/twbs/bootstrap/pull/39930)
