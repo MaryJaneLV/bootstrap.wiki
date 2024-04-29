@@ -26,6 +26,16 @@ A proposed fix involves adjusting the condition logic to correctly handle the te
 
 < UML Diagram Here >
 
+## Proposed Fix Design
+1. Updated Conditional Logic:
+* Remove the original conditionals.
+* Set `text-decoration` to `$link-decoration`.
+
+2. Separate link-hover-decoration Handling:
+* Use an @if statement to check if `$link-hover-decoration` is not equal to underline.
+* If true, set `text-decoration` to `$link-hover-decoration`.
+
+
 ## Fix Source Code
 
 ```
@@ -38,8 +48,14 @@ text-decoration: if($link-decoration == none, null, $link-decoration);
 }
 ```
 
-# Fix Submission
-The fix was submitted as a pull request on GitHub:
+## 
+
+# Conclusion
+The new approach ensures that `text-decoration` always reflects the value of `$link-decoration`.
+
+The @if statement selectively overrides `text-decoration` with the hover decoration value (`$link-hover-decoration`) only when it's not `underline` (to avoid conflicts).
+
+The fix has been submitted as a pull request on GitHub:
 < PR Link >
 
 
