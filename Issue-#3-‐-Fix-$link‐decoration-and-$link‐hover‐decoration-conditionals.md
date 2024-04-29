@@ -11,7 +11,7 @@ The issue involves the incorrect handling of link decorations in several SCSS fi
 
 # Changes to the source code files 
 
-The affected SCSS files are:
+The issue impacts the following SCSS files within the Bootstrap project:
 * scss/_buttons.scss
 * scss/_card.scss
 * scss/_dropdown.scss
@@ -20,6 +20,15 @@ The affected SCSS files are:
 * scss/_navbar.scss
 * scss/_pagination.scss
 
+**Before Fix:**
+
+<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/1009df4c-fa2c-452e-b5d5-500a7853cd0b" width=50% height=50%>
+
+**After Fix:**
+
+<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/aa76550a-3ff2-4331-aecb-dce23b44d384" width=50% height=50%>
+
+In these files, the original code attempted to optimize link decoration handling by omitting the text-decoration property under specific conditions. However, this led to incorrect behavior due to incomplete consideration of all possible text-decoration values. The fix aims to rectify this by ensuring proper handling of the text-decoration property based on specified conditions.
 
 # Design of the fix
 
@@ -35,7 +44,6 @@ A proposed fix involves adjusting the condition logic to correctly handle the te
 2. Separate link-hover-decoration Handling:
 * Use an @if statement to check if `$link-hover-decoration` is not equal to underline.
 * If true, set `text-decoration` to `$link-hover-decoration`.
-
 
 ## Fix Source Code
 
