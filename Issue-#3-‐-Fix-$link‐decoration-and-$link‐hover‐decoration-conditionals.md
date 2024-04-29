@@ -10,6 +10,7 @@ The issue involves the incorrect handling of link decorations in several SCSS fi
 * Context: The issue affects the rendering of link decorations in various components of the Bootstrap framework, impacting the visual appearance and usability of web pages built using Bootstrap.
 
 # Changes to the source code files 
+
 The affected SCSS files are:
 * scss/_buttons.scss
 * scss/_card.scss
@@ -47,8 +48,6 @@ text-decoration: if($link-decoration == none, null, $link-decoration);
   text-decoration: $link-hover-decoration;
 }
 ```
-
-## 
 
 # Conclusion
 The new approach ensures that `text-decoration` always reflects the value of `$link-decoration`.
