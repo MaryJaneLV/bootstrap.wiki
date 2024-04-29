@@ -25,7 +25,7 @@ The affected SCSS files are:
 
 A proposed fix involves adjusting the condition logic to correctly handle the text-decoration property based on the specified requirements. Here's the proposed fix illustrated in a UML sequence diagram:
 
-< UML Diagram Here >
+![UML - Design of the fix](https://github.com/MaryJaneLV/bootstrap/assets/387876/b3c234ec-92c1-495f-862f-52afe3b6a48f)
 
 ## Proposed Fix Design
 1. Updated Conditional Logic:
