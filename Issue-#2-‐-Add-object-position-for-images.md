@@ -23,7 +23,8 @@ Traditionally you would add some class to this image and then specify the styles
 
 The fix was applied to the code file `scss/_utilities.scss` and the modifications can be seen here:
 
-!!!!!! insert ss of the modification
+<img width="758" alt="Screenshot 2024-04-29 at 12 21 04" src="https://github.com/MaryJaneLV/bootstrap/assets/91564973/04194f40-2cc1-4ae5-9403-2937f2f698e7">
+
 
 These changes define the object-position utility class, enabling developers to control the positioning of images with greater precision. The object-position property is now responsive and compatible with printing, allowing for consistent display across various devices and media types. Additionally, a set of predefined values has been specified, including options for center, top left, top right, top center, bottom left, bottom right, and bottom center positioning.
 
@@ -109,4 +110,5 @@ In this use case diagram, we have the following use cases:
 # Conclusion
 
 Moving forward, we remain committed to fostering an open and collaborative development process, where community feedback and contributions continue to drive the evolution of Bootstrap as a leading front-end framework.
-!!!!!!! add link to PR
+
+A pull request was created [PR2](https://github.com/MaryJaneLV/bootstrap/pull/2)
