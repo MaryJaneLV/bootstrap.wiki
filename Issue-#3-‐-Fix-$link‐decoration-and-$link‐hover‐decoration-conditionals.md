@@ -52,23 +52,23 @@ text-decoration: if($link-decoration == none, null, $link-decoration);
 ### Test Scenarios
 
 **Scenario 1: Basic Text Decoration Values**
-* Test Values: 
+* **Test Values:** 
   * $link-decoration: none
   * $link-decoration: underline
   * $link-decoration: initial (default value)
   * $link-decoration: custom-decoration (a custom value)
-* Expected Behavior: 
+* **Expected Behavior:**
   * All links and text elements should have text-decoration set to the corresponding value of $link-decoration.
   * Hover effects should not override the set text-decoration (unless explicitly defined in $link-hover-decoration).
 
 **Scenario 2: Interaction with $link-hover-decoration**
-* Test Values: 
+* **Test Values:**
   * $link-decoration: none
   * $link-decoration: underline
   * $link-decoration: custom-decoration
   * $link-hover-decoration: underline (common case)
   * $link-hover-decoration: dotted (different value)
-* Expected Behavior: 
+* **Expected Behavior:**
   * When hovering over links, the text-decoration property should change to the value of $link-hover-decoration, overriding the base decoration set by $link-decoration.
   * Non-underline values for $link-hover-decoration should be applied correctly during hover interactions.
 
