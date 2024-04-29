@@ -22,11 +22,11 @@ The issue impacts the following SCSS files within the Bootstrap project:
 
 **Before Fix:**
 
-<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/1009df4c-fa2c-452e-b5d5-500a7853cd0b" width=50% height=50%>
+<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/1009df4c-fa2c-452e-b5d5-500a7853cd0b" width=70% height=70%>
 
 **After Fix:**
 
-<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/aa76550a-3ff2-4331-aecb-dce23b44d384" width=50% height=50%>
+<img src="https://github.com/MaryJaneLV/bootstrap/assets/387876/aa76550a-3ff2-4331-aecb-dce23b44d384" width=70% height=70%>
 
 In these files, the original code attempted to optimize link decoration handling by omitting the text-decoration property under specific conditions. However, this led to incorrect behavior due to incomplete consideration of all possible text-decoration values. The fix aims to rectify this by ensuring proper handling of the text-decoration property based on specified conditions.
 
