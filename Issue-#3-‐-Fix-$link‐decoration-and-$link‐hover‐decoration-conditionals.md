@@ -54,7 +54,14 @@ A proposed fix involves adjusting the condition logic to correctly handle the te
 
 ## Proposed Fix Design
 
-Replace the existing code with the following fix in _buttons.scss, _card.scss, _dropdown.scss, _list-group.scss, _nav.scss, _navbar.scss, _pagination.scss.
+Replace the existing code with the following fix in:
+* _buttons.scss
+* _card.scss
+* _dropdown.scss
+* _list-group.scss
+* _nav.scss
+* _navbar.scss
+* _pagination.scss
 
 1. Updated Conditional Logic:
 * Remove the original conditionals.
