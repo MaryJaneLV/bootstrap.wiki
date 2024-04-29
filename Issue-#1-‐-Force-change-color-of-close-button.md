@@ -20,6 +20,8 @@ Which is fine, until you add to the immediate parent component of the button a d
 
 The fix was applied to the code file _close.scss which is located in the scss folder.
 
+<img width="540" alt="image" src="https://github.com/MaryJaneLV/bootstrap/assets/74019056/16c4293c-60a6-4fd8-a72c-4be52dfca70b">
+
 We added logic to the css file where if you set the data-bs-theme="light" to the button itself, it will not apply the filter that makes the button adjust its color according to the selected theme.
 
 The `.bg-warning` class assigns an orange background color to the element:
@@ -45,6 +47,8 @@ We introduced the logic into the CSS file that would enable developers to specif
 ## UML Use Case
 
 In this diagram, we have the following use cases:
+
+<img width="297" alt="image" src="https://github.com/MaryJaneLV/bootstrap/assets/74019056/a9e31668-4b2a-442d-a625-ccfe6ac32fe4">
 
 ### Adapt Close Button Color
 
@@ -81,4 +85,5 @@ The close button ignores color adaptation and maintains its color, ensuring cons
 
 **Alternative Flow**: None
 
+After the problem was successfully fixed, we created a pull request ([PR1](https://github.com/MaryJaneLV/bootstrap/pull/1)) which will hopefully be reviewed and merged soon.
 
