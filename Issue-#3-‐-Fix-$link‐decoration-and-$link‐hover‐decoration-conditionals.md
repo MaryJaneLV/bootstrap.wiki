@@ -104,4 +104,4 @@ The new approach ensures that `text-decoration` always reflects the value of `$l
 The @if statement selectively overrides `text-decoration` with the hover decoration value (`$link-hover-decoration`) only when it's not `underline` (to avoid conflicts).
 
 The fix has been submitted as a pull request on GitHub:
-< PR Link >
+[< PR Link >](https://github.com/twbs/bootstrap/pull/39934)
